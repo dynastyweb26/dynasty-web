@@ -16,6 +16,16 @@ const nextConfig = {
         source: '/products/:path*',
         destination: 'https://dynastywebproducts.vercel.app/products/:path*',
       },
+      // Client clip upload page (dynasty-drop project) at dynastyweb.co/contentsystem.
+      // Client links are /contentsystem/u/<slug>; nothing links to it from the site.
+      {
+        source: '/contentsystem',
+        destination: 'https://dynasty-drop.vercel.app/contentsystem',
+      },
+      {
+        source: '/contentsystem/:path*',
+        destination: 'https://dynasty-drop.vercel.app/contentsystem/:path*',
+      },
     ];
   },
 };
